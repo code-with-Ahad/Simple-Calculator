@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to right,#333 , #0f0d0d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.calculator{
+    width: 400px;
+    border: 1px solid #222;
+    padding: 40px 20px;
+    border-radius: 20px;
+    background-color: #222;
+    box-shadow: 8px 8px 15px rgba(0, 0 , 0, 0.2);
+}
+input{
+    padding: 20px;
+    width: 100%;
+    text-align: right;
+    background-color: transparent;
+    border: none;
+    font-size: 40px;
+    color: #ffffff;
+    cursor: pointer;
+    
+}
+input::placeholder{
+    color: #ffffff;
+}
+.btn{
+    margin-top: 8px;
+}
+button{
+    height: 70px;
+    width: 70px;
+    margin: 8px;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 3px 6px 15px rgba(272,272,272,0.2);
+    background-color: rgb(250, 250, 250);
+}
+#clear-btn{
+    color: rgb(23, 118, 155);
+    
+}
+#del-btn{
+    color: rgb(138, 17, 17);
+}
+#equal-btn{
+    background-color: rgb(255, 206, 70);
+    font-size: 30px;
+}
+.calc-btn{
+    color: rgb(144, 27, 198);
+    font-size: 30px;
+}
+
+@media screen and (max-width: 500px) {
+     button{
+        height: 45px;
+        width: 45px;
+        font-size: 20px;
+     }
+     .calculator{
+        width: 300px;
+     }
+}
